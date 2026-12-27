@@ -1,0 +1,12 @@
+S0 100
+K 100
+r 0.03
+q 0
+T 1
+V0 0.04
+theta 0.04
+kappa 2
+xi 0.20
+rho -0.5
+numSimulations 10000
+numSteps 252

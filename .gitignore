@@ -1,0 +1,13 @@
+# compiled files
+/main
+/lsv
+*.o
+*.dSYM/
+
+# macOS / editor
+.DS_Store
+.vscode/
+
+# not part of the submission
+*.pages
+Assignement.docx
